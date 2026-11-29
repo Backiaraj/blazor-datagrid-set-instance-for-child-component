@@ -1,61 +1,60 @@
 # Blazor DataGrid - Set Instance for Child Component
 
-A sample Blazor application demonstrating how to access and manipulate child grid instances in the [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) component using master-detail grids with template-based hierarchical data.
-
 ## Overview
 
-This repository demonstrates a practical pattern for working with master-detail grids in Blazor DataGrid. The example shows how to:
+This sample demonstrates how to get and set a child grid instance in the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid). When working with hierarchical DataGrid layouts, developers often need to access child grid instances programmatically to perform operations, update settings, or interact with nested grid content. The sample illustrates a practical implementation pattern for obtaining references to child DataGrid components and managing them within a hierarchy grid structure. This approach is useful when implementing advanced parent-child grid interactions and dynamic grid behavior.
 
-- Create master-detail grid layouts using `DetailTemplate`
-- Store and access child grid instances dynamically via a dictionary
-- Interact with child grids programmatically from parent grid events
-- Handle toolbar interactions on child grids
+## Key Features
 
-The sample displays a master grid of employees with expandable detail rows showing order information for each employee. When a detail row is expanded, a child grid instance is created and can be accessed for operations like retrieving selected records.
-
-## Features
-
-- **Master-Detail Hierarchy** - Expandable rows that display related data in nested grids
-- **Child Grid Instance Access** - Programmatic access to child grid instances for dynamic interactions
-- **Dynamic Query Filtering** - Automatically filter detail grid data based on parent row selection
-- **Toolbar Interactions** - Custom toolbar actions on child grids with event handling
-- **Bulk Operations** - Retrieve and manipulate selected records from child grids asynchronously
-- **Efficient Pagination** - Handle large datasets with configurable page sizes on detail grids
+- Demonstrates hierarchical DataGrid implementation using Syncfusion Blazor DataGrid.
+- Shows how to obtain a reference to a child grid instance.
+- Demonstrates assigning and managing child grid instances programmatically.
+- Provides a reference implementation for parent-child DataGrid interaction scenarios.
+- Illustrates communication between parent and child DataGrid components.
+- Enables developers to access child grid APIs after the grid has been rendered.
+- Demonstrates instance management techniques used in hierarchy grid applications.
 
 ## Prerequisites
 
-* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+- Visual Studio 2022 or Visual Studio Code
+- .NET SDK compatible with the project's target framework
 
-## Getting Started
+## How to Run the Project
 
-### Clone the repository
+**Visual Studio 2022**
 
-```bash
-git clone https://github.com/SyncfusionExamples/blazor-datagrid-set-instance-for-child-component.git
-cd blazor-datagrid-set-instance-for-child-component
-```
+1. Clone or download the repository.
+2. Open the solution file located in the `ChildGridInstance` project folder.
+3. Restore all NuGet packages.
+4. Set the `ChildGridInstance` project as the startup project if required.
+5. Build the solution.
+6. Run the application using `Ctrl+F5`.
 
-### Run with Visual Studio
+**Visual Studio Code**
 
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the project directory.
 
 ```bash
-# Restore dependencies
+cd ChildGridInstance
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
-## References
+4. Open the local URL displayed in the terminal after the application starts.
 
-**Documentation**: https://blazor.syncfusion.com/documentation/getting-started/blazor-server-side-visual-studio
+## Project Structure
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/overview?theme=fluent2
+- `ChildGridInstance/Pages/` — contains the Blazor page that hosts the parent DataGrid, child DataGrid, and child instance management implementation.
+- `ChildGridInstance/Data/` — contains the sample data used by the hierarchy grid.
+
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- For feature documentation, see the Syncfusion Blazor DataGrid Hierarchy Grid documentation: https://help.syncfusion.com/grid-sdk/blazor/data-grid/detail-template
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
